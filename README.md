@@ -77,7 +77,5 @@
 [![GitHub](https://img.shields.io/badge/GitHub-PythosX-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PythosX)
 [![Studio](https://img.shields.io/badge/Studio-Creative%20Digital%20Studio-111111?style=for-the-badge)](#)
 
-</div>
-
 
 </div>
