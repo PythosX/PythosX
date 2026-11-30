@@ -1,7 +1,7 @@
 
+<div align="center">
   
 ### ⚡ PythosX 
-<div align="center">
 
 ### DIGITAL BUILDER • CODE NINJA • SYSTEM EXPLORER
 
