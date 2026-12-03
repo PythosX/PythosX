@@ -72,6 +72,8 @@
 
 ### `YOUR BUSINESS DESERVES TO BE SEEN.`
 
+## Karan Ghorpade
+
 <br/>
 
 [![Website](https://img.shields.io/badge/Website-Pythos%20Studio-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](#)
