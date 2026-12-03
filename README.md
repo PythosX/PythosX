@@ -50,6 +50,7 @@
 <h3 align="center">Build Tools & Infrastructure</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/Supabase-F38020?style=flat-square&logo=Supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/ClaudeFlare-000000?style=flat-square&logo=ClaudeFlare&logoColor=white" alt="ClaudeFlare" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
   <img src="https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white" alt="Render" />
   <img src="https://img.shields.io/badge/Github-0B0D0E?style=flat-square&logo=Github&logoColor=white" alt="GitHub" />
