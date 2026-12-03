@@ -73,7 +73,6 @@
 
 ### `YOUR BUSINESS DESERVES TO BE SEEN.`
 
-## Karan Ghorpade
 
 <br/>
 
